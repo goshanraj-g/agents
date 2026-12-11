@@ -1,0 +1,13 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "Goshanraj Govindaraj"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Personal agent skills for learning, deciding, debugging, and writing without slop."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "agent-skills",
+  "version": "0.1.0",
+  "description": "Personal agent skills for learning, deciding, debugging, and writing without slop.",
+  "author": {
+    "name": "Goshanraj Govindaraj"
+  },
+  "keywords": ["skills", "learning", "decisions", "debugging", "technical-writing"],
+  "skills": [
+    "./skills/learning/grill-me",
+    "./skills/learning/quiz-me",
+    "./skills/learning/teach",
+    "./skills/learning/explain-again",
+    "./skills/learning/tour",
+    "./skills/learning/rubber-duck",
+    "./skills/learning/til",
+    "./skills/thinking/decide",
+    "./skills/thinking/challenge",
+    "./skills/thinking/first-principles",
+    "./skills/engineering/diagnose",
+    "./skills/engineering/pr",
+    "./skills/engineering/guardrails",
+    "./skills/open-source/oss-fix",
+    "./skills/writing/technical-writing",
+    "./skills/writing/writing-for-agents",
+    "./skills/writing/commit",
+    "./skills/writing/deslop",
+    "./skills/workflow/context-handoff",
+    "./skills/workflow/skills-router"
+  ]
+}
